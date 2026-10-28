@@ -5,12 +5,12 @@
     programs.helium = {
       enable = true;
 
-      # 🚩 Flags - Command-line arguments always passed to Helium
+      # Flags - Command-line arguments always passed to Helium
       flags = [
         "--ozone-platform-hint=auto"
       ];
 
-      # 🎯 Policies - Written to /etc/chromium/policies/managed/helium-nixos.json
+      # Policies - Written to /etc/chromium/policies/managed/helium-nixos.json
       # Also written to /etc/helium/policies/managed/ for future compatibility
       policies = {
         "BrowserSignin" = 0;
@@ -26,13 +26,13 @@
       };
     };
 
-      custom.persist.user.directories = [
-        ".config/net.imput.helium"
-      ];
+    custom.persist.user.directories = [
+      ".config/net.imput.helium"
+    ];
 
-      custom.keybinds = {
-        "Mod+B".spawn = [
-        "helium"
+    custom.keybinds = {
+      "Mod+B".spawn = [
+      "helium"
       ];
     };
   };
