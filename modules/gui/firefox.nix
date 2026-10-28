@@ -99,5 +99,12 @@
         "firefox"
       ];
     };
+
+    #custom.keybinds = {
+    #  "Mod+Shift+B" = {
+    #    action = "spawn:firefox";
+    #    repeat = false;
+    #  };
+    #};
   };
 }
