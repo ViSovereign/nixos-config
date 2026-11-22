@@ -4,6 +4,7 @@
     kitty = inputs.nix-wrapper-modules.wrappers.kitty.wrap {
       inherit pkgs;
       settings = import ./_settings.nix { inherit (self.theme) colors; };
+      keybindings = import ./_keybindings.nix;
     };
   });
 
@@ -15,6 +16,6 @@
     {
       environment.systemPackages = [ pkg ];
 
-      custom.keybinds."Mod+X".spawn = lib.getExe pkg;
+      custom.keybinds."Mod+Return".spawn = lib.getExe pkg;
     };
 }
