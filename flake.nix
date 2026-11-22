@@ -32,10 +32,7 @@
 
     nixcord = {
       url = "github:flameflag/nixcord";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        treefmt-nix.follows = "treefmt-nix";
-      };
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nix-index-database = {
