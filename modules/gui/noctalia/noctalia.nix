@@ -124,7 +124,8 @@
         "Mod+W".spawn = [
           exe
           "msg"
-          "window-switcher"
+          "panel-toggle"
+          "noctalia/wallhaven:browser"
         ];
         "Mod+Comma".spawn = [
           exe
