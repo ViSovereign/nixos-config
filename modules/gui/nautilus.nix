@@ -6,7 +6,7 @@
     services.udisks2.enable = true;
 
     custom.keybinds = {
-      "Mod+E".spawn = [
+      "Mod+Shift+E".spawn = [
         "nautilus"
       ];
     };

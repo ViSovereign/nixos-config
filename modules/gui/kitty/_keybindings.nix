@@ -1,5 +1,5 @@
 let
-  leader = "ctrl+space";
+  leader = "alt+space";
 in
 {
   "${leader}>v" = "launch --location=vsplit --cwd=current";
